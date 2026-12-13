@@ -1,6 +1,17 @@
 # 📚 Basic Data Structures – Phitron Batch 10
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus](https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge\&logo=cplusplus)" />   \<img src="[https://img.shields.io/badge/Course-Phitron-orange?style=for-the-badge](https://img.shields.io/badge/Course-Phitron-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Batch-10-green?style=for-the-badge](https://img.shields.io/badge/Batch-10-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C%2B%2B-blue?style=for-the-badge&logo=cplusplus" />
+  <img src="https://img.shields.io/badge/Course-Phitron-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Batch-10-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>Learning Data Structures | Practicing C++ | Improving Problem Solving</b>
+</p>
+
+---
 
 ## 🚀 About This Repository
 
@@ -8,49 +19,56 @@ Welcome to my **Basic Data Structures** learning journey with **Phitron – Batc
 
 This repository contains my daily practice codes, module solutions, assignments, and problem-solving exercises throughout the course.
 
-My goal is to build a strong foundation in Data Structures, improve problem-solving skills, and prepare myself for Competitive Programming.
+The main purpose of this repository is to develop a strong understanding of Data Structures, improve programming skills, and build a solid foundation for Competitive Programming.
 
 ## 🎯 Learning Objectives
 
 - Understand the fundamentals of Data Structures.
 - Learn Time and Space Complexity.
-- Master STL Vector and Binary Search.
-- Understand Singly and Doubly Linked Lists.
+- Master C++ STL Vector and Binary Search.
+- Understand Singly Linked List and Doubly Linked List.
 - Implement different Linked List operations.
 - Improve logical thinking and problem-solving skills.
+- Write clean, readable, and efficient C++ code.
 - Build a strong foundation for Competitive Programming.
+
+---
 
 ## 📖 Course Modules & Schedule
 
-### Week 01
+### 📅 Week 01
 
-| Date   | Module                                | Status |
-| ------ | ------------------------------------- | ------ |
-| Dec 12 | Module 01: Time and Space Complexity  | ⬜      |
-| Dec 13 | No Module                             | —      |
-| Dec 14 | Module 02: STL Vector + Binary Search | ⬜      |
-| Dec 15 | No Module                             | —      |
-| Dec 16 | Module 03: Singly Linked List         | ⬜      |
-| Dec 17 | Module 04: Assignment 01              | ⬜      |
-| Dec 18 | No Module                             | —      |
+| Date | Day | Module | Status |
+|:---:|:---:|---|:---:|
+| Dec 12 | Saturday | Module 01: Time and Space Complexity | ⬜ |
+| Dec 13 | Sunday | No Module | — |
+| Dec 14 | Monday | Module 02: STL Vector + Binary Search | ⬜ |
+| Dec 15 | Tuesday | No Module | — |
+| Dec 16 | Wednesday | Module 03: Singly Linked List | ⬜ |
+| Dec 17 | Thursday | Module 04: Assignment 01 | ⬜ |
+| Dec 18 | Friday | No Module | — |
 
-### Week 02
+### 📅 Week 02
 
-| Date   | Module                                           | Status |
-| ------ | ------------------------------------------------ | ------ |
-| Dec 19 | Module 05: Singly Linked List Operations         | ⬜      |
-| Dec 20 | No Module                                        | —      |
-| Dec 21 | Module 06: More Operations on Singly Linked List | ⬜      |
-| Dec 22 | No Module                                        | —      |
-| Dec 23 | Module 07: Doubly Linked List                    | ⬜      |
-| Dec 24 | Module 08: Assignment 02                         | ⬜      |
-| Dec 25 | No Module                                        | —      |
+| Date | Day | Module | Status |
+|:---:|:---:|---|:---:|
+| Dec 19 | Saturday | Module 05: Singly Linked List Operations | ⬜ |
+| Dec 20 | Sunday | No Module | — |
+| Dec 21 | Monday | Module 06: More Operations on Singly Linked List | ⬜ |
+| Dec 22 | Tuesday | No Module | — |
+| Dec 23 | Wednesday | Module 07: Doubly Linked List | ⬜ |
+| Dec 24 | Thursday | Module 08: Assignment 02 | ⬜ |
+| Dec 25 | Friday | No Module | — |
 
-**Progress:** Update the status as you complete each module.
+### 📌 Progress Status
 
-- ⬜ Not Started
-- 🟡 In Progress
-- ✅ Completed
+| Symbol | Meaning |
+|:---:|---|
+| ⬜ | Not Started |
+| 🟡 | In Progress |
+| ✅ | Completed |
+
+---
 
 ## 🧠 Topics Covered
 
@@ -60,10 +78,12 @@ My goal is to build a strong foundation in Data Structures, improve problem-solv
 - [ ] Binary Search
 - [ ] Singly Linked List
 - [ ] Singly Linked List Operations
-- [ ] Advanced Linked List Operations
+- [ ] More Linked List Operations
 - [ ] Doubly Linked List
 - [ ] Assignment 01
 - [ ] Assignment 02
+
+---
 
 ## 📂 Repository Structure
 
@@ -89,22 +109,36 @@ Basic_Data_Structures_Phitron_Batch-10/
 └── README.md
 ```
 
+---
+
 ## 💻 Technologies & Tools
 
-- **Language:** C++
+<p align="left">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+- **Programming Language:** C++
 - **IDE:** Visual Studio Code
 - **Version Control:** Git
-- **Repository Hosting:** GitHub
-- **Course Platform:** Phitron
+- **Code Hosting:** GitHub
+- **Learning Platform:** Phitron
+
+---
 
 ## 📈 My Goals
 
-1. Complete every course module.
+1. Complete every course module successfully.
 2. Practice coding regularly.
-3. Solve all assignments independently.
+3. Solve assignments independently.
 4. Understand concepts instead of memorizing code.
-5. Improve my Competitive Programming skills.
-6. Maintain clean and organized code on GitHub.
+5. Improve problem-solving abilities.
+6. Prepare for Competitive Programming.
+7. Maintain clean and organized code on GitHub.
+
+---
 
 ## 🌱 Learning Journey
 
@@ -112,8 +146,20 @@ This repository represents my continuous learning journey in programming and pro
 
 Every module, assignment, and practice problem is a step toward becoming a better programmer.
 
-**Learn → Practice → Solve → Improve**
+<p align="center">
+  <b>Learn → Practice → Solve → Improve</b>
+</p>
 
 ---
 
-\<p align="center">   \<b>👨‍💻 Coded with dedication by Tarek\</b>   \<br/>   \<i>Keep Learning. Keep Coding. Keep Growing! 🚀\</i> \</p>
+## 👨‍💻 Author
+
+<p align="center">
+  <b>Tarek</b>
+  <br/>
+  <a href="https://github.com/">GitHub</a>
+</p>
+
+<p align="center">
+  <i>Keep Learning. Keep Coding. Keep Growing! 🚀</i>
+</p>
